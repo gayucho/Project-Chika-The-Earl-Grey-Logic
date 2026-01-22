@@ -7,7 +7,7 @@ def main(page: ft.Page):
     page.title = "Project Chika: The Earl Grey Logic"
     page.theme_mode = ft.ThemeMode.DARK
     page.window_width = 550
-    page.window_height = 370
+    page.window_height = 400
     page.bgcolor = "#1a1a1a"
 
     page.padding = 20
@@ -17,8 +17,12 @@ def main(page: ft.Page):
     }
 
 
-    player_ibuki = ft.Audio(src="Sons/ibuki-mioda.mp3", autoplay=False)
+
+    player_ibuki = ft.Audio(src="Ibuki_sounds/som_correto1.5.mp3", autoplay=False)
     page.overlay.append(player_ibuki)
+
+    player_voz_ibuki = ft.Audio(src="Sons/ibuki-mioda.mp3", autoplay=False)
+    page.overlay.append(player_voz_ibuki)
 
     player_monokuma = ft.Audio(src="Sons/daahahahahaha.mp3", autoplay=False)
     page.overlay.append(player_monokuma)
@@ -136,10 +140,11 @@ def main(page: ft.Page):
             bgcolor="#222222",
             border_radius=5,
             
-            content=ft.Icon(
-                name=ft.icons.GAMEPAD_OUTLINED,
-                color="#555555",
-                size=20,
+            content=ft.Image(
+               src="Sprites/mono_icon.png",
+                width=50,
+                height=50,
+                fit=ft.ImageFit.CONTAIN,
             ),
             alignment=ft.alignment.center,
             ),
@@ -165,6 +170,8 @@ def main(page: ft.Page):
     def verificar_resposta(e):
         resposta_certa = jogo["deck_atual"][jogo["carta_atual"]]
         resposta_usuario = entrada.value.lower().strip()
+
+        player_tocado = None
                     
         if resposta_usuario == resposta_certa:
             
@@ -173,16 +180,23 @@ def main(page: ft.Page):
                 caminho_personagem = mapa_sprites.get(personagem_atual)
 
                 sprite.content = ft.Image(src=caminho_personagem,fit=ft.ImageFit.CONTAIN)
+                
+                if resposta_certa == 'mioda ibuki':
+                    player_tocado = player_voz_ibuki.play()
+
+                else:
+                  player_tocado = player_ibuki.play()  
 
             else:
                 sprite.content = ft.Image(src="Sprites/Ibuki_Mioda_Halfbody_Sprite_29.webp", fit=ft.ImageFit.CONTAIN)
+                player_tocado = player_ibuki.play()
             
             
             sprite.visible = True
 
 
 
-            player_ibuki.play()
+            player_tocado
 
             feedback.spans = []
             feedback.value = "Acertou! Meus parabéns!"

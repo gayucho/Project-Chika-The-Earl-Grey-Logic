@@ -1,0 +1,45 @@
+nomes do arquivo dos sprites:
+
+DANGANRONPA 1:
+
+makoto_sprite ✅
+hina_sprite ✅
+byakuya_sprite ✅
+kyoko_sprite ✅
+celes_sprite ✅
+sakura_sprite ✅
+toko_sprite ✅
+chihiro_sprite ✅
+sayaka_sprite ✅
+
+DANGANRONPA 2:
+
+tanaka_sprite ✅
+soda sprite ✅
+nekomaru_sprite ✅
+fuyuhiko_sprite
+sonia_sprite ✅
+hiyoko_sprite ✅
+peko_sprite ✅
+mahiru_sprite ✅
+
+
+DANGANRONPA V3:
+
+miu_sprite ✅
+
+suichi_sprite ✅
+
+kokichi_sprite ✅
+
+tojo sprite ✅
+
+maki sprite ✅
+
+kaede_sprite ✅
+
+kaito_sprite ✅
+
+himiko_sprite ✅
+
+tenko_sprite ✅

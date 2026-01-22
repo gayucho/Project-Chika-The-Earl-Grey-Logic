@@ -34,26 +34,162 @@ deck_kanas = {
 }
 
 deck_personagens = {
-    # Komaeda Nagito
-    'こまえだ なぎと': 'komaeda nagito', 
+
+    #============================================
+    # DANGANRONPA 1 (DR1)
+    #============================================
     
-    # Hinata Hajime
-    'ひなた はじめ': 'hinata hajime',
+   # Naegi Makoto (Absolute hope)
+    'なえぎ\nまこと': 'naegi makoto',
+
+    # Asahina Aoi (Donuts!)
+    'あさひな\nあおい': 'asahina aoi',
+
+    # Togami Byakuya (puta.)
+    'とがみ\nびゃくや': 'togami byakuya',
+
+    # Kirigiri Kyoko (Kyoko tem som longo no final - ou)
+    'きりぎり\nきょうこ': 'kirigiri kyoko',
+
+    # Ludenberg Celestia (Katakana Mode!)
+    'ルーデンベルク\nセレスティア': 'ludenberg celestia',
+
+    # Ogami Sakura (Oogami - Som longo no O)
+    'おおがみ\nさくら': 'ogami sakura',
+
+    # Fukawa Toko (tesouras na bunda)
+    'ふかわ\nとうこ': 'fukawa toko',
+
+    # Fujisaki Chihiro (best waifu)
+    'ふじさき\nちひろ': 'fujisaki chihiro',
+
+    #sayaka Maizono (Desgraçada, pobre do betinha makoto!)
+    'まいぞの\nさやか': 'maizono sayaka',
+
+    #============================================
+    # DANGANRONPA 2 (DR2)
+    #============================================
+
+    # Komaeda Nagito (HOPE)
+    'こまえだ\nなぎと': 'komaeda nagito', 
+    
+    # Hinata Hajime 
+    'ひなた\nはじめ': 'hinata hajime',
     
     # Tsumiki Mikan (A Best Waifu) 💉
-    'つみき みかん': 'tsumiki mikan',
+    'つみき\nみかん': 'tsumiki mikan',
     
     # Nanami Chiaki
-    'ななみ ちあき': 'nanami chiaki',
+    'ななみ\nちあき': 'nanami chiaki',
     
     # Mioda Ibuki
-    'みおだ いぶき': 'mioda ibuki'
+    'みおだ\nいぶき': 'mioda ibuki',
+
+    # Tanaka Gundham* (Cadê os Quatro devas sombrios da destruição?!)
+    'たなか\nガンダム': 'tanaka gundham',
+
+    # Soda Kazuichi (Souda - Som longo)
+    'そうだ\nかずいち': 'soda kazuichi',
+
+    # Nidai Nekomaru
+    'にだい\nねこまる': 'nidai nekomaru',
+
+    # Kuzuryu Fuyuhiko (Kuzuryuu - Ryu pequeno e longo)
+    'くずりゅう\nふゆひこ': 'kuzuryu fuyuhiko',
+
+    # Nevermind Sonia (Full Katakana)
+    'ネバーマインド\nソニア': 'nevermind sonia',
+
+    # Saionji Hiyoko
+    'さいおんじ\nひよこ': 'saionji hiyoko',
+
+    # Pekoyama Peko
+    'ぺこやま\nぺこ': 'pekoyama peko',
+
+    # Koizumi Mahiru
+    'こいずみ\nまひる': 'koizumi mahiru',
+
+    #============================================
+    # DANGANRONPA V3 (DRV3)
+    #============================================
+
+    # Iruma Miu (A Inventora Pervertida)
+    'いるま\nみう': 'iruma miu',
+
+    # Yumeno Himiko (Nyeh...)
+    'ゆめの\nひみこ': 'yumeno himiko',
+
+    # Tojo Kirumi (Toujou - Dois sons longos!)
+    'とうじょう\nきるみ': 'tojo kirumi',
+
+    # Harukawa Maki (Do you want to die?)
+    'はるかわ\nまき': 'harukawa maki',
+
+    # Tenko Chabashira (DEGENERATE MALE!)
+    'ちゃばしら\nてんこ': 'chabashira tenko',
+
+    # Saihara Shuichi (Shuuchi - Som longo no uu)
+    'さいはら\nしゅういち': 'saihara shuichi',
+
+    # Oma Kokichi (Ouma - Som longo)
+    'おうま\nこきち': 'oma kokichi',
+
+    # Kaede Akamatsu (But that's Kayayday's lie, isn't it?)
+    'あかまつ\nかえで': 'akamatsu kaede',
+
+    # Kaito Momota (The Luminary of the Stars!)
+    'ももた\nかいと': 'momota kaito'
+
 }
 
 mapa_sprites = {
-    'こまえだ なぎと': 'Sprites/nagito_sprite.webp',
-    'ひなた はじめ': 'Sprites/hajime_sprite.webp',
-    'つみき みかん': 'Sprites/mikan_sprite.webp',
-    'ななみ ちあき': 'Sprites/chiaki_sprite.webp',
-    'みおだ いぶき': 'Sprites/Ibuki_Mioda_Halfbody_Sprite_29.webp'
+
+    #============================================
+    # DANGANRONPA 1 (DR1)
+    #============================================
+
+    'なえぎ\nまこと': 'Sprites/makoto_sprite.webp',
+    'まいぞの\nさやか': 'Sprites/sayaka_sprite.webp',
+    'きりぎり\nきょうこ': 'Sprites/kyoko_sprite.webp',
+    'とがみ\nびゃくや': 'Sprites/byakuya_sprite.webp',
+    'ふかわ\nとうこ': 'Sprites/toko_sprite.webp',
+    'ふじさき\nちひろ': 'Sprites/chihiro_sprite.webp',
+    'あさひな\nあおい': 'Sprites/hina_sprite.webp',
+    'おおがみ\nさくら': 'Sprites/sakura_sprite.webp',
+    'ルーデンベルク\nセレスティア': 'Sprites/celes_sprite.webp',
+
+
+    #============================================
+    # DANGANRONPA 2 (DR2)
+    #============================================
+
+    'こまえだ\nなぎと': 'Sprites/nagito_sprite.webp',
+    'ひなた\nはじめ': 'Sprites/hajime_sprite.webp',
+    'つみき\nみかん': 'Sprites/mikan_sprite.webp',
+    'ななみ\nちあき': 'Sprites/chiaki_sprite.webp',
+    'みおだ\nいぶき': 'Sprites/Ibuki_Mioda_Halfbody_Sprite_29.webp',
+    'たなか\nガンダム': 'Sprites/tanaka_sprite.webp',
+    'そうだ\nかずいち': 'Sprites/soda_sprite.webp', 
+    'にだい\nねこまる': 'Sprites/nekomaru_sprite.webp',
+    'くずりゅう\nふゆひこ': 'Sprites/fuyuhiko_sprite.webp',
+    'ネバーマインド\nソニア': 'Sprites/sonia_sprite.webp', 
+    'さいおんじ\nひよこ': 'Sprites/hiyoko_sprite.webp',
+    'ぺこやま\nぺこ': 'Sprites/peko_sprite.webp',
+    'こいずみ\nまひる': 'Sprites/mahiru_sprite.webp',
+
+
+    #============================================
+    # DANGANRONPA V3 (DRV3)
+    #============================================
+
+    'いるま\nみう': 'Sprites/miu_sprite.webp',
+    'さいはら\nしゅういち': 'Sprites/shuichi_sprite.webp',
+    'おうま\nこきち': 'Sprites/kokichi_sprite.webp',
+    'とうじょう\nきるみ': 'Sprites/tojo_sprite.webp',
+    'はるかわ\nまき': 'Sprites/maki_sprite.webp',
+    'あかまつ\nかえで': 'Sprites/kaede_sprite.webp',
+    'ももた\nかいと': 'Sprites/kaito_sprite.webp',
+    'ゆめの\nひみこ': 'Sprites/himiko_sprite.webp',
+    'ちゃばしら\nてんこ': 'Sprites/tenko_sprite.webp',
+
 }
