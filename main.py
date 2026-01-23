@@ -26,6 +26,15 @@ def main(page: ft.Page):
 
     player_monokuma = ft.Audio(src="Sons/daahahahahaha.mp3", autoplay=False)
     page.overlay.append(player_monokuma)
+
+    player_monokuma_final = ft.Audio(src="Sons/audiodepair.ogg", autoplay=False)
+    page.overlay.append(player_monokuma_final)
+
+    player_chiaki_final = ft.Audio(src="Sons/MOSHI-MOSHI.ogg", autoplay=False)
+    page.overlay.append(player_chiaki_final)
+
+    player_mikan_final = ft.Audio(src="Sons/audiohope.ogg", autoplay=False)
+    page.overlay.append(player_mikan_final)
     
 
 
@@ -35,18 +44,30 @@ def main(page: ft.Page):
         "carta_atual": None,
         "fonte_atual": "Pixel-jrpg",
         "streak": 0,
-        "indice": 0
+        "indice": 0,
+        "respondidos": 0.0,
+        "erros": 0
     }
 
     def iniciar_jogo():
+        page.clean()
+
+        page.add(head, body)
+
         jogo["lista_bagunçada"] = list(jogo["deck_atual"])
         random.shuffle(jogo["lista_bagunçada"])
 
         jogo["carta_atual"] = jogo["lista_bagunçada"][0]
         jogo["indice"] = 0
         jogo["streak"] = 0
+        jogo["respondidos"] = 0
+        jogo["erros"] = 0
+
+        barra_progresso.value = 0.0
+        barra_progresso.update()
 
         texto_kana.value = jogo["carta_atual"]
+        sprite.visible = False
 
         texto_streak.value = "COMBO: 0"
         texto_streak.color = "gray"
@@ -79,6 +100,13 @@ def main(page: ft.Page):
         page.update()
 
 
+
+    barra_progresso = ft.ProgressBar(
+        width=275,
+        height=10,
+        color="#F225AA",
+        value=0
+    )
 
     texto_streak = ft.Text(
         value= "COMBO: 0",
@@ -164,7 +192,62 @@ def main(page: ft.Page):
         font_family="Pixel-jrpg"
     )
 
+    def tela_final():
+        page.clean()
 
+        hope_despair = ft.Container(
+            width=150,
+            height=150,
+            bgcolor="transparent",
+            visible=True,
+            content=None
+        )
+
+        def botao_restart_funcao(e):
+            iniciar_jogo()
+
+
+        botao_restart = ft.ElevatedButton("Reiniciar o despair! puhuhu", on_click=botao_restart_funcao)
+
+        texto_final = ft.Text(
+            value="",
+            color="#FF00FF",
+            size=30,
+            font_family="Pixel-jrpg"
+        )
+
+        
+        if jogo['erros'] == 0:
+            hope_despair.content = ft.Image(src="Sprites/Mikan_Tsumiki_3.webp", fit=ft.ImageFit.CONTAIN)
+            texto_final.value = "M-me perdoe! E-eu fiquei olhando tanto que achei que i-ia atrapalhar... Mas v-você foi p-perfeito! P-posso cuidar de você agora?"
+            texto_final.size = 15
+            player_mikan_final.play()
+
+        elif jogo['erros'] <= 10:
+            hope_despair.content = ft.Image(src="Sprites/Chiaki_Nanami 2.webp", fit=ft.ImageFit.CONTAIN)
+            texto_final.value = "Vc foi o melhor, continue assim :3!"
+            player_chiaki_final.play()
+
+        else:
+            hope_despair.content = ft.Image(src="Sprites/monokuma_despair.webp", fit=ft.ImageFit.CONTAIN)
+            texto_final.value = "Parabéns, Ultimate combo breaker!"
+            player_monokuma_final.play()
+        
+
+        body_final = ft.Column(
+            controls=[hope_despair, texto_final, botao_restart],
+            alignment=ft.MainAxisAlignment.CENTER,
+            horizontal_alignment=ft.CrossAxisAlignment.CENTER,
+            expand=True,
+            width=float("inf")
+        )
+        page.add(body_final)
+        page.update()
+
+
+
+
+        
     
 
     def verificar_resposta(e):
@@ -195,6 +278,11 @@ def main(page: ft.Page):
             sprite.visible = True
 
 
+            jogo['respondidos'] += 1
+            progresso_atual = jogo['respondidos'] / len(jogo["lista_bagunçada"])
+            barra_progresso.value = progresso_atual
+            barra_progresso.update()
+
 
             player_tocado
 
@@ -206,12 +294,8 @@ def main(page: ft.Page):
 
             time.sleep(2)
 
-                        
-            jogo['indice'] = (jogo['indice'] + 1) % len(jogo["lista_bagunçada"])
-            nova_carta = jogo["lista_bagunçada"][jogo['indice']]
-            jogo['carta_atual'] = nova_carta
-            texto_kana.value = nova_carta
-            
+
+
             jogo["streak"] += 1
             texto_streak.value = f"COMBO: {jogo['streak']}"
             
@@ -220,6 +304,22 @@ def main(page: ft.Page):
                 texto_streak.opacity = 1.0
                 usami.visible = True
                 page.update()
+
+
+            if jogo['respondidos'] == len(jogo["lista_bagunçada"]):
+                tela_final()
+                return
+
+
+
+            jogo['indice'] = (jogo['indice'] + 1) % len(jogo["lista_bagunçada"])
+
+            nova_carta = jogo["lista_bagunçada"][jogo['indice']]
+            jogo['carta_atual'] = nova_carta
+            texto_kana.value = nova_carta
+
+
+            
 
 
             sprite.content = None
@@ -246,6 +346,7 @@ def main(page: ft.Page):
 
             sprite.visible = False
 
+            jogo['erros'] += 1
             jogo['streak'] = 0
             texto_streak.value = "COMBO: 0"
             texto_streak.color = "gray"
@@ -279,7 +380,7 @@ def main(page: ft.Page):
     grupo_direita = ft.Row(controls=[texto_streak, usami])
 
     head = ft.Row(
-        controls=[menu_decks, grupo_direita],
+        controls=[menu_decks, barra_progresso, grupo_direita],
         alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
         vertical_alignment=ft.CrossAxisAlignment.CENTER
     )
@@ -298,8 +399,6 @@ def main(page: ft.Page):
                 horizontal_alignment=ft.CrossAxisAlignment.CENTER
                 )
     
-    
-    page.add(head, body)
 
 
     
