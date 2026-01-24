@@ -1,4 +1,4 @@
-deck_kanas = {
+deck_hiraganas = {
     # --- VOGAIS ---
     'あ': 'a', 'い': 'i', 'う': 'u', 'え': 'e', 'お': 'o',
     
@@ -31,6 +31,41 @@ deck_kanas = {
 
     # --- N (Nasal) ---
     'ん': 'n'
+}
+
+deck_katakanas = {
+    # --- VOGAIS ---
+    'ア': 'a', 'イ': 'i', 'ウ': 'u', 'エ': 'e', 'オ': 'o',
+    
+    # --- K (Ka, Ki, Ku, Ke, Ko) ---
+    'カ': 'ka', 'キ': 'ki', 'ク': 'ku', 'ケ': 'ke', 'コ': 'ko',
+    
+    # --- S (Sa, Shi, Su, Se, So) ---
+    'サ': 'sa', 'シ': 'shi', 'ス': 'su', 'セ': 'se', 'ソ': 'so',
+    
+    # --- T (Ta, Chi, Tsu, Te, To) ---
+    'タ': 'ta', 'チ': 'chi', 'ツ': 'tsu', 'テ': 'te', 'ト': 'to',
+    
+    # --- N (Na, Ni, Nu, Ne, No) ---
+    'ナ': 'na', 'ニ': 'ni', 'ヌ': 'nu', 'ネ': 'ne', 'ノ': 'no',
+    
+    # --- H (Ha, Hi, Fu, He, Ho) ---
+    'ハ': 'ha', 'ヒ': 'hi', 'フ': 'fu', 'ヘ': 'he', 'ホ': 'ho',
+    
+    # --- M (Ma, Mi, Mu, Me, Mo) ---
+    'マ': 'ma', 'ミ': 'mi', 'ム': 'mu', 'メ': 'me', 'モ': 'mo',
+
+    # --- Y (Ya, Yu, Yo) ---
+    'ヤ': 'ya', 'ユ': 'yu', 'ヨ': 'yo',
+
+    # --- R (Ra, Ri, Ru, Re, Ro) ---
+    'ラ': 'ra', 'リ': 'ri', 'ル': 'ru', 'レ': 're', 'ロ': 'ro',
+
+    # --- W (Wa, Wo) ---
+    'ワ': 'wa', 'ヲ': 'wo', 
+
+    # --- N (Nasal) ---
+    'ン': 'n'
 }
 
 deck_personagens = {

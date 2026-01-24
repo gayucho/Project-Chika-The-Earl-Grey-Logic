@@ -1,7 +1,7 @@
 import flet as ft
 import random
 import time
-from data import deck_kanas, deck_personagens, mapa_sprites
+from data import deck_hiraganas, deck_katakanas, deck_personagens, mapa_sprites
 
 def main(page: ft.Page):
     page.title = "Project Chika: The Earl Grey Logic"
@@ -33,13 +33,16 @@ def main(page: ft.Page):
     player_chiaki_final = ft.Audio(src="Sons/MOSHI-MOSHI.ogg", autoplay=False)
     page.overlay.append(player_chiaki_final)
 
+    player_chiaki_bravinha = ft.Audio(src="Sons/chiaki_bravinha.mp3", autoplay=False) #ALERTA DE FOFURA EXTREMA
+    page.overlay.append(player_chiaki_bravinha)
+
     player_mikan_final = ft.Audio(src="Sons/audiohope.ogg", autoplay=False)
     page.overlay.append(player_mikan_final)
     
 
 
     jogo = {
-        "deck_atual": deck_kanas,
+        "deck_atual": deck_hiraganas,
         "lista_bagunçada": [],
         "carta_atual": None,
         "fonte_atual": "Pixel-jrpg",
@@ -90,8 +93,12 @@ def main(page: ft.Page):
     def trocar_deck(e):
         escolha_deck = e.control.text
         
-        if escolha_deck == "Kanas":
-            jogo["deck_atual"] = deck_kanas
+        if escolha_deck == "Hiraganas":
+            jogo["deck_atual"] = deck_hiraganas
+
+        elif escolha_deck == "katakanas":
+            jogo["deck_atual"] = deck_katakanas
+
         else:
             jogo["deck_atual"] = deck_personagens
 
@@ -180,8 +187,10 @@ def main(page: ft.Page):
             tooltip="Alterar deck",
 
             items=[
-            ft.PopupMenuItem(text="Kanas", on_click=trocar_deck),
+            ft.PopupMenuItem(text="Hiraganas", on_click=trocar_deck),
+            ft.PopupMenuItem(text="katakanas", on_click=trocar_deck),
             ft.PopupMenuItem(text="Personagens", on_click=trocar_deck),
+            
         ]
             )
 
@@ -268,7 +277,9 @@ def main(page: ft.Page):
                     player_tocado = player_voz_ibuki.play()
 
                 else:
-                  player_tocado = player_ibuki.play()  
+                  player_tocado = player_ibuki.play()
+
+
 
             else:
                 sprite.content = ft.Image(src="Sprites/Ibuki_Mioda_Halfbody_Sprite_29.webp", fit=ft.ImageFit.CONTAIN)
@@ -329,6 +340,25 @@ def main(page: ft.Page):
             entrada.focus()
 
             page.update()
+        
+        elif resposta_usuario == "":
+            feedback.spans = []
+
+            sprite.content = ft.Image(src="Sprites/Chiaki_Nanami 2.webp", fit=ft.ImageFit.CONTAIN)
+            feedback.value = "Não vai chutar nada?"
+            feedback.color = "#8ac3d1"
+            sprite.visible = True
+            player_chiaki_bravinha.play()
+
+            page.update()
+            time.sleep(2)
+
+            sprite.visible = False
+            feedback.value = ""
+            entrada.focus()
+            page.update()
+
+            return
 
         else:
 

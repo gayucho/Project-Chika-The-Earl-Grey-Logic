@@ -22,7 +22,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='AstolfoTrojan 1.6',
+    name='AstolfoTrojan 1.7',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
