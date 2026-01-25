@@ -19,6 +19,7 @@ Ibuki_Mioda_Halfbody_Sprite_29 ✅
 chiaki_sprite ✅
 chiaki_nanami_2 ✅
 chiaki_nanami_5 ✅
+chiaki_nanami_3 ✅
 
 mikan_sprite ✅
 Mikan_Tsumiki_3 ✅

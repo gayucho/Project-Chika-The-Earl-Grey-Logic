@@ -124,15 +124,19 @@ VERSÃO 1.8:
 
 \- mudar ícone ✅
 
-\- musica de fundo (BGM)
+\- musica de fundo (BGM) ✅
 
-\- Botão de mute para a musica
+\- Botão de mute para a musica ✅
+
+
+
+\*\*BUG: App resetar e bgm duplicar infinitamente, sempre que spamar o botão de toca de deck.
 
 
 
 \- Arrumar o tamanho dos sprites no krita ✅
 
-\- Arrumar/melhorar layout tela final
+\- Arrumar/melhorar layout tela final ✅
 
 
 
