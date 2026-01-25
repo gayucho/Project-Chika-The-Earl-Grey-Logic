@@ -13,15 +13,18 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4 
+      - uses: actions/checkout@v4
 
       - name: Instalar Python
-        uses: actions/setup-python@v5  
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
       - name: Instalar Flet
         run: pip install flet
+
+      - name: Limpar a Cozinha (Delete old build)
+        run: rm -rf build
 
       - name: Cozinhar o Site (Build)
         run: flet build web --base-url /Project-Chika-The-Earl-Grey-Logic/
