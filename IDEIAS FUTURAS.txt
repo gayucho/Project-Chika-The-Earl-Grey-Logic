@@ -15,16 +15,20 @@ FALAS PERSONALIZADAS:
 
 - Ter duas fontes, a pixelada que já está e a  mais padrão de pc msm. Tendo um botão no canto superior direito para trocar entre elas
 
-- O feedback de erro ser uma risada do monokuma com alguma frase aleatória dele (ex: Hora da punição! PuHuhuhu) ✅
 
 - musica de fundo? com botão para ativar e desativar?
 
-- quando o usuário finalizar um deck, aparecer o gif do monokuma dançando e junto um texto como: "a aula do seu diretor favorito já acabou, volte amanha para mais despair puhuhu...✅
+- se o usuário errar 10 vezes seguidas, o Monokuma normal some e aparece esse "Monolingo" na tela com uma frase: "Você quer morrer ou quer aprender Hiragana?".
 
- - se o jogador terminar o deck invicto, a mikan aparecerá te parabenizando. Mas se vc perder o combo, a chiaki aparece emburrada te motivando (perfeito)!✅
- 
-Sobre a Chiaki fazendo bico (Sprite 2): 💡 Sugestão: Que tal usar ela futuramente para quando o jogador apertar Enter sem digitar nada? Tipo: você tenta enviar a resposta vazia e ela aparece fazendo bico, como quem diz: "Ei, você tem que jogar sério!" ou "Não vai chutar nada?". Fica perfeito com a expressão! (ROUBEI SUA IDEIA MSM KKKKKKKK)
+- A minha visão para quando você for desenhar o seu próprio logo:
 
+Imagine um ícone dividido ao meio, mas não verticalmente (esquerda/direita) igual ao Monokuma.
+
+Fundo: Metade Rosa Choque (Monomi), Metade Preto Absoluto (Monokuma).
+
+O Símbolo: O Grampo de Cabelo da Chiaki (a navezinha de Space Invaders) bem no centro, em Pixel Art branco, brilhando.
+
+- Quanto vc completar os hope shards e ganhar a calcinha da personagem, vc libera ele para ser o "personagem padrão" do programa
 
 - Chance de o nagito aparecer e salvar seu combo se vc errar kkkk
 

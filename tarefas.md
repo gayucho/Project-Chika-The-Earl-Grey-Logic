@@ -32,7 +32,7 @@
 
 
 
-VERSÃO 1.5:
+VERSÃO 1.5 ✅:
 
 
 
@@ -60,43 +60,103 @@ VERSÃO 1.5:
 
 
 
+
+
+VERSÃO 1.6 ✅:
+
+
+
+\- Barra de progresso do deck ✅
+
+\- Tela de final, despair (monokuma quando perder o combo) / hope (mikan quando esta invicto) ✅
+
+
+
+\- Poder aparecer a chiaki te motivando quando terminar tendo quebrado o combo 1 vez. (talvez) ✅
+
+\- O monokuma apareceria so se vc terminar o deck sem combo (talvez) ✅
+
+
+
+
+
+\- Consertar o loop infinito de perguntas do app, ele terminar ao responder o deck inteiro. ✅
+
+\- layout da tela final ✅
+
+
+
+Eca... Que desempenho lamentável! Até um Sr. Formiga acertaria mais que você, seu lixo!" (Isso dá vontade de jogar de novo só pra calar a boca dela kkkk).
+
+
+
+Foi um bom jogo, mas faltou foco. Tente de novo, eu espero / Poxa... você quebrou o combo.". Ela fica chateada por você. É aquele "tough love" fofo.
+
+
+
+I-Incrível! V-você não errou nada! E-eu nem precisei pegar o kit de primeiros socorros! D-deixa eu te dar um abraço?"
+
+
+
+
+
+
+
+VERSÃO 1.7 ✅:
+
+
+
+\- Adicionar kanas (novo deck) ✅
+
+\- input vazio = chiaki emburrada ✅
+
+\- "Não vai chutar nada?" ✅
+
+
+
+
+
+VERSÃO 1.8:
+
+
+
+\- Mudar o Nome do Executável ✅
+
+\- mudar ícone ✅
+
+\- musica de fundo (BGM)
+
+\- Botão de mute para a musica
+
+
+
+\- Arrumar o tamanho dos sprites no krita ✅
+
+\- Arrumar/melhorar layout tela final
+
+
+
+\- Deploy na Web (Github Pages)
+
+
+
 VERSÃO 2.0:
 
 
 
-\- Adicionar as vozes faltantes
-
-\- Arrumar o tamanho dos sprites
-
-
-
-
-
-\- Katakanas
-
-
-
-
-
-\- Se você acerta a resposta e ele aparece assim, parece que ele está sendo sarcástico, tipo: "Óooo parabéns, você sabe ler, que incrível! (só que não)
-
-
-
-
+\- Adicionar vozes de varios personagens
 
 \- Cada personagem ter uma msg de erro própria? dela envergonhada ou te julgando?
 
 \- Mudar design, dar identidade visual pro app!
 
-\- Musica de fundo? com botão para ativar e desativar?
+
+
+\- modo ibuki: Sem imagens, somente audio!
 
 
 
 \- Ter duas fontes, a pixelada que já está e a  mais padrão de pc msm. Tendo um botão no canto superior direito para trocar entre elas
-
-
-
-\- Quando o jogador apertar Enter sem digitar nada? Tipo: você tenta enviar a resposta vazia e ela aparece fazendo bico, como quem diz: "Ei, você tem que jogar sério!" ou "Não vai chutar nada?". Fica perfeito com a expressão! (ROUBEI SUA IDEIA MSM KKKKKKKK)
 
 
 
@@ -104,53 +164,7 @@ VERSÃO 2.0:
 
 
 
-\- se o jogador terminar o deck invicto, a mikan aparecerá te parabenizando. Mas se vc perder o combo, a chiaki aparece emburrada te motivando (perfeito)!
+\- Adicionar bordas coloridas (Estilo "Truth Bullet" ou menus do jogo).
 
-
-
-
-
-
-
-ideias novas:
-
-
-
-\- Atualização sonora! Sons para cada personagem!
-
-
-
-\- BWAHAHAHA! EU SABIA QUE VOCÊ CONSEGUIA, MAGRICELA!
-
-\- ISSO AÍ! Esse momento precisa ser eternizado! Sorria!
-
-\- Hmph. Finalmente acertou uma. Não espere que eu te elogie por fazer o mínimo, seu lixo. / "P-peraí... você acertou mesmo? N-não fique se achando só porque teve sorte, seu bobo! (Mas... até que foi impressionante)."
-
-
-
-\- Nova tela para adicionar kanas e nomes ou palavras, onde vc pode dar caminhos para as imagens e sons que vc quer que toque quando acertar aquela palavra
-
-
-
-\- Ter duas fontes, a pixelada que já está e a  mais padrão de pc msm. Tendo um botão no canto superior direito para trocar entre elas
-
-
-
-\- O feedback de erro ser uma risada do monokuma com alguma frase aleatória dele (ex: Hora da punição! PuHuhuhu) ✅
-
-
-
-\- musica de fundo? com botão para ativar e desativar?
-
-
-
-\- quando o usuário finalizar um deck, aparecer o gif do monokuma dançando e junto um texto como: "a aula do seu diretor favorito já acabou, volte amanha para mais despair puhuhu...
-
-
-
- - se o jogador terminar o deck invicto, a mikan aparecerá te parabenizando. Mas se vc perder o combo, a chiaki aparece emburrada te motivando (perfeito)!
-
-
-
-Sobre a Chiaki fazendo bico (Sprite 2): 💡 Sugestão: Que tal usar ela futuramente para quando o jogador apertar Enter sem digitar nada? Tipo: você tenta enviar a resposta vazia e ela aparece fazendo bico, como quem diz: "Ei, você tem que jogar sério!" ou "Não vai chutar nada?". Fica perfeito com a expressão! (ROUBEI SUA IDEIA MSM KKKKKKKK)
+\- Animações sutis nas transições
 

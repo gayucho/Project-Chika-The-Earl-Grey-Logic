@@ -6,21 +6,42 @@ makoto_sprite ✅
 hina_sprite ✅
 byakuya_sprite ✅
 kyoko_sprite ✅
-celes_sprite ✅
-sakura_sprite ✅
+celes_sprite ✅ 
+sakura_sprite ✅ 
 toko_sprite ✅
 chihiro_sprite ✅
 sayaka_sprite ✅
 
 DANGANRONPA 2:
 
+Ibuki_Mioda_Halfbody_Sprite_29 ✅
+
+chiaki_sprite ✅
+chiaki_nanami_2 ✅
+chiaki_nanami_5 ✅
+
+mikan_sprite ✅
+Mikan_Tsumiki_3 ✅
+
+hajime_sprite ✅
+
+nagito_sprite ✅
+
 tanaka_sprite ✅
-soda sprite ✅
+
+soda_sprite ✅
+
 nekomaru_sprite ✅
-fuyuhiko_sprite
-sonia_sprite ✅
+
+fuyuhiko_sprite ✅
+
+sonia_sprite ✅ 
+
 hiyoko_sprite ✅
+monokuma_despair ✅
+
 peko_sprite ✅
+
 mahiru_sprite ✅
 
 
@@ -28,17 +49,17 @@ DANGANRONPA V3:
 
 miu_sprite ✅
 
-suichi_sprite ✅
+shuichi_sprite ✅
 
 kokichi_sprite ✅
 
-tojo sprite ✅
+tojo_sprite ✅
 
-maki sprite ✅
+maki_sprite ✅
 
 kaede_sprite ✅
 
-kaito_sprite ✅
+kaito_sprite ✅ 
 
 himiko_sprite ✅
 
