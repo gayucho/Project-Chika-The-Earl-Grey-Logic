@@ -7,9 +7,9 @@ def main(page: ft.Page):
     page.title = "Project Chika: The Earl Grey Logic"
     page.theme_mode = ft.ThemeMode.DARK
     page.window.icon = "Sprites/icone.ico"
-    page.window.width = 550
-    page.window.height = 400
     page.bgcolor = "#1a1a1a"
+
+    page.scroll = "adaptive"
 
     page.padding = 20
 
@@ -227,8 +227,8 @@ def main(page: ft.Page):
         page.padding = 0
 
         hope_despair = ft.Container(
-            width=500,
-            height=500,
+            width=None,
+            height=None,
             bgcolor="transparent",
             visible=True,
             content=None,
