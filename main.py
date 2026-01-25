@@ -6,14 +6,15 @@ from data import deck_hiraganas, deck_katakanas, deck_personagens, mapa_sprites
 def main(page: ft.Page):
     page.title = "Project Chika: The Earl Grey Logic"
     page.theme_mode = ft.ThemeMode.DARK
-    page.window_width = 550
-    page.window_height = 400
+    page.window.icon = "Sprites/icone.ico"
+    page.window.width = 550
+    page.window.height = 400
     page.bgcolor = "#1a1a1a"
 
     page.padding = 20
 
     page.fonts ={
-        "Pixel-Jrpg": "Fontes/DotGothic16-Regular.ttf"
+        "Pixel-Jrpg": "Fontes/DotGothic16-Regular.ttf",
     }
 
 
@@ -38,6 +39,9 @@ def main(page: ft.Page):
 
     player_mikan_final = ft.Audio(src="Sons/audiohope.ogg", autoplay=False)
     page.overlay.append(player_mikan_final)
+
+    bgm = ft.Audio(src="BGM/Beautiful Lie (Full).mp3", autoplay=True, volume=0.25, release_mode=ft.audio.ReleaseMode.LOOP,)
+    page.overlay.append(bgm)
     
 
 
@@ -102,9 +106,19 @@ def main(page: ft.Page):
         else:
             jogo["deck_atual"] = deck_personagens
 
+
         iniciar_jogo()
 
         page.update()
+
+    def mute(e):
+
+        if bgm.volume == 0.25:
+            bgm.volume = 0
+        else:
+            bgm.volume = 0.25
+
+        bgm.update()
 
 
 
@@ -129,7 +143,7 @@ def main(page: ft.Page):
         height=30,
         bgcolor="transparent",
         visible=False,
-        content= ft.Image(src="Sprites/Usami.png", fit=ft.ImageFit.CONTAIN)
+        content= ft.Image(src="Sprites/Usami.webp", fit=ft.ImageFit.CONTAIN)
     )
 
     monokuma = ft.Container(
@@ -167,6 +181,13 @@ def main(page: ft.Page):
 
             label_style=ft.TextStyle(font_family="Pixel-jrpg")
         )
+    
+    mute_bgm = ft.ElevatedButton(
+        width=35,
+        height=35,
+        content=ft.Image(src="2.0 assets beta/43125-astolfoshake.gif"), 
+        on_click=mute
+        )
 
     menu_decks = ft.PopupMenuButton(
         content=ft.Container(
@@ -203,37 +224,59 @@ def main(page: ft.Page):
 
     def tela_final():
         page.clean()
+        page.padding = 0
 
         hope_despair = ft.Container(
-            width=150,
-            height=150,
+            width=500,
+            height=500,
             bgcolor="transparent",
             visible=True,
-            content=None
+            content=None,
+            expand=True
         )
 
         def botao_restart_funcao(e):
+            page.padding = 20
             iniciar_jogo()
 
 
-        botao_restart = ft.ElevatedButton("Reiniciar o despair! puhuhu", on_click=botao_restart_funcao)
+        botao_restart = ft.Container(ft.ElevatedButton(
+            "Reiniciar o despair!",
+            on_click=botao_restart_funcao,
+            height=32,
+            style=ft.ButtonStyle(
+                shape=ft.RoundedRectangleBorder(radius=2),
+                color= ft.colors.WHITE,
+                bgcolor="#ff00ff",
+                text_style=ft.TextStyle(size=18, font_family="Pixel-jrpg")
+            )),
+            padding=10) 
 
-        texto_final = ft.Text(
+        texto_final =ft.Text(
             value="",
-            color="#FF00FF",
+            color="white",
             size=30,
-            font_family="Pixel-jrpg"
+            font_family="Pixel-jrpg",
+            text_align=ft.TextAlign.LEFT
         )
+
+        caixa_final = ft.Container(
+            content=texto_final,
+            border=ft.border.only(top=ft.border.BorderSide(1, "white")),
+            bgcolor="#CC000000",
+            width=float("inf"),
+            padding=20,
+            )
 
         
         if jogo['erros'] == 0:
             hope_despair.content = ft.Image(src="Sprites/Mikan_Tsumiki_3.png", fit=ft.ImageFit.CONTAIN)
             texto_final.value = "M-me perdoe! E-eu fiquei olhando tanto que achei que i-ia atrapalhar... Mas v-você foi p-perfeito! P-posso cuidar de você agora?"
-            texto_final.size = 15
+            texto_final.size = 22
             player_mikan_final.play()
 
         elif jogo['erros'] <= 10:
-            hope_despair.content = ft.Image(src="Sprites/Chiaki_Nanami 2.png", fit=ft.ImageFit.CONTAIN)
+            hope_despair.content = ft.Image(src="Sprites/Chiaki_Nanami_3.png", fit=ft.ImageFit.CONTAIN)
             texto_final.value = "Vc foi o melhor, continue assim :3!"
             player_chiaki_final.play()
 
@@ -241,16 +284,20 @@ def main(page: ft.Page):
             hope_despair.content = ft.Image(src="Sprites/monokuma_despair.png", fit=ft.ImageFit.CONTAIN)
             texto_final.value = "Parabéns, Ultimate combo breaker!"
             player_monokuma_final.play()
-        
+    
 
-        body_final = ft.Column(
-            controls=[hope_despair, texto_final, botao_restart],
-            alignment=ft.MainAxisAlignment.CENTER,
-            horizontal_alignment=ft.CrossAxisAlignment.CENTER,
-            expand=True,
-            width=float("inf")
+        head_final = ft.Row(
+            controls=[botao_restart],
+            alignment=ft.MainAxisAlignment.END,
         )
-        page.add(body_final)
+
+        body_final = ft.Stack(
+            controls=[hope_despair, caixa_final],
+            alignment=ft.alignment.bottom_center,
+            expand=True,
+        )
+
+        page.add(head_final, body_final)
         page.update()
 
 
@@ -303,7 +350,7 @@ def main(page: ft.Page):
 
             page.update()
 
-            time.sleep(2)
+            time.sleep(1.25)
 
 
 
@@ -410,7 +457,7 @@ def main(page: ft.Page):
     grupo_direita = ft.Row(controls=[texto_streak, usami])
 
     head = ft.Row(
-        controls=[menu_decks, barra_progresso, grupo_direita],
+        controls=[menu_decks, mute_bgm, barra_progresso, grupo_direita],
         alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
         vertical_alignment=ft.CrossAxisAlignment.CENTER
     )
