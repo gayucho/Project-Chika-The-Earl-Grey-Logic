@@ -183,48 +183,48 @@ mapa_sprites = {
     # DANGANRONPA 1 (DR1)
     #============================================
 
-    'なえぎ\nまこと': 'Sprites/makoto_sprite.webp',
-    'まいぞの\nさやか': 'Sprites/sayaka_sprite.webp',
-    'きりぎり\nきょうこ': 'Sprites/kyoko_sprite.webp',
-    'とがみ\nびゃくや': 'Sprites/byakuya_sprite.webp',
-    'ふかわ\nとうこ': 'Sprites/toko_sprite.webp',
-    'ふじさき\nちひろ': 'Sprites/chihiro_sprite.webp',
-    'あさひな\nあおい': 'Sprites/hina_sprite.webp',
-    'おおがみ\nさくら': 'Sprites/sakura_sprite.webp',
-    'ルーデンベルク\nセレスティア': 'Sprites/celes_sprite.webp',
+    'なえぎ\nまこと': 'Sprites/makoto_sprite.png',
+    'まいぞの\nさやか': 'Sprites/sayaka_sprite.png',
+    'きりぎり\nきょうこ': 'Sprites/kyoko_sprite.png',
+    'とがみ\nびゃくや': 'Sprites/byakuya_sprite.png',
+    'ふかわ\nとうこ': 'Sprites/toko_sprite.png',
+    'ふじさき\nちひろ': 'Sprites/chihiro_sprite.png',
+    'あさひな\nあおい': 'Sprites/hina_sprite.png',
+    'おおがみ\nさくら': 'Sprites/sakura_sprite.png',
+    'ルーデンベルク\nセレスティア': 'Sprites/celes_sprite.png',
 
 
     #============================================
     # DANGANRONPA 2 (DR2)
     #============================================
 
-    'こまえだ\nなぎと': 'Sprites/nagito_sprite.webp',
-    'ひなた\nはじめ': 'Sprites/hajime_sprite.webp',
-    'つみき\nみかん': 'Sprites/mikan_sprite.webp',
-    'ななみ\nちあき': 'Sprites/chiaki_sprite.webp',
-    'みおだ\nいぶき': 'Sprites/Ibuki_Mioda_Halfbody_Sprite_29.webp',
-    'たなか\nガンダム': 'Sprites/tanaka_sprite.webp',
-    'そうだ\nかずいち': 'Sprites/soda_sprite.webp', 
-    'にだい\nねこまる': 'Sprites/nekomaru_sprite.webp',
-    'くずりゅう\nふゆひこ': 'Sprites/fuyuhiko_sprite.webp',
-    'ネバーマインド\nソニア': 'Sprites/sonia_sprite.webp', 
-    'さいおんじ\nひよこ': 'Sprites/hiyoko_sprite.webp',
-    'ぺこやま\nぺこ': 'Sprites/peko_sprite.webp',
-    'こいずみ\nまひる': 'Sprites/mahiru_sprite.webp',
+    'こまえだ\nなぎと': 'Sprites/nagito_sprite.png',
+    'ひなた\nはじめ': 'Sprites/hajime_sprite.png',
+    'つみき\nみかん': 'Sprites/mikan_sprite.png',
+    'ななみ\nちあき': 'Sprites/chiaki_sprite.png',
+    'みおだ\nいぶき': 'Sprites/Ibuki_Mioda_Halfbody_Sprite_29.png',
+    'たなか\nガンダム': 'Sprites/tanaka_sprite.png',
+    'そうだ\nかずいち': 'Sprites/soda_sprite.png', 
+    'にだい\nねこまる': 'Sprites/nekomaru_sprite.png',
+    'くずりゅう\nふゆひこ': 'Sprites/fuyuhiko_sprite.png',
+    'ネバーマインド\nソニア': 'Sprites/sonia_sprite.png', 
+    'さいおんじ\nひよこ': 'Sprites/hiyoko_sprite.png',
+    'ぺこやま\nぺこ': 'Sprites/peko_sprite.png',
+    'こいずみ\nまひる': 'Sprites/mahiru_sprite.png',
 
 
     #============================================
     # DANGANRONPA V3 (DRV3)
     #============================================
 
-    'いるま\nみう': 'Sprites/miu_sprite.webp',
-    'さいはら\nしゅういち': 'Sprites/shuichi_sprite.webp',
-    'おうま\nこきち': 'Sprites/kokichi_sprite.webp',
-    'とうじょう\nきるみ': 'Sprites/tojo_sprite.webp',
-    'はるかわ\nまき': 'Sprites/maki_sprite.webp',
-    'あかまつ\nかえで': 'Sprites/kaede_sprite.webp',
-    'ももた\nかいと': 'Sprites/kaito_sprite.webp',
-    'ゆめの\nひみこ': 'Sprites/himiko_sprite.webp',
-    'ちゃばしら\nてんこ': 'Sprites/tenko_sprite.webp',
+    'いるま\nみう': 'Sprites/miu_sprite.png',
+    'さいはら\nしゅういち': 'Sprites/shuichi_sprite.png',
+    'おうま\nこきち': 'Sprites/kokichi_sprite.png',
+    'とうじょう\nきるみ': 'Sprites/tojo_sprite.png',
+    'はるかわ\nまき': 'Sprites/maki_sprite.png',
+    'あかまつ\nかえで': 'Sprites/kaede_sprite.png',
+    'ももた\nかいと': 'Sprites/kaito_sprite.png',
+    'ゆめの\nひみこ': 'Sprites/himiko_sprite.png',
+    'ちゃばしら\nてんこ': 'Sprites/tenko_sprite.png',
 
 }

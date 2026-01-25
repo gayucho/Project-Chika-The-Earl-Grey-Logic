@@ -129,7 +129,7 @@ def main(page: ft.Page):
         height=30,
         bgcolor="transparent",
         visible=False,
-        content= ft.Image(src="Sprites/Usami.webp", fit=ft.ImageFit.CONTAIN)
+        content= ft.Image(src="Sprites/Usami.png", fit=ft.ImageFit.CONTAIN)
     )
 
     monokuma = ft.Container(
@@ -227,18 +227,18 @@ def main(page: ft.Page):
 
         
         if jogo['erros'] == 0:
-            hope_despair.content = ft.Image(src="Sprites/Mikan_Tsumiki_3.webp", fit=ft.ImageFit.CONTAIN)
+            hope_despair.content = ft.Image(src="Sprites/Mikan_Tsumiki_3.png", fit=ft.ImageFit.CONTAIN)
             texto_final.value = "M-me perdoe! E-eu fiquei olhando tanto que achei que i-ia atrapalhar... Mas v-você foi p-perfeito! P-posso cuidar de você agora?"
             texto_final.size = 15
             player_mikan_final.play()
 
         elif jogo['erros'] <= 10:
-            hope_despair.content = ft.Image(src="Sprites/Chiaki_Nanami 2.webp", fit=ft.ImageFit.CONTAIN)
+            hope_despair.content = ft.Image(src="Sprites/Chiaki_Nanami 2.png", fit=ft.ImageFit.CONTAIN)
             texto_final.value = "Vc foi o melhor, continue assim :3!"
             player_chiaki_final.play()
 
         else:
-            hope_despair.content = ft.Image(src="Sprites/monokuma_despair.webp", fit=ft.ImageFit.CONTAIN)
+            hope_despair.content = ft.Image(src="Sprites/monokuma_despair.png", fit=ft.ImageFit.CONTAIN)
             texto_final.value = "Parabéns, Ultimate combo breaker!"
             player_monokuma_final.play()
         
@@ -282,7 +282,7 @@ def main(page: ft.Page):
 
 
             else:
-                sprite.content = ft.Image(src="Sprites/Ibuki_Mioda_Halfbody_Sprite_29.webp", fit=ft.ImageFit.CONTAIN)
+                sprite.content = ft.Image(src="Sprites/Ibuki_Mioda_Halfbody_Sprite_29.png", fit=ft.ImageFit.CONTAIN)
                 player_tocado = player_ibuki.play()
             
             
@@ -344,8 +344,8 @@ def main(page: ft.Page):
         elif resposta_usuario == "":
             feedback.spans = []
 
-            sprite.content = ft.Image(src="Sprites/Chiaki_Nanami 2.webp", fit=ft.ImageFit.CONTAIN)
-            feedback.value = "Não vai chutar nada?"
+            sprite.content = ft.Image(src="Sprites/Chiaki_Nanami 2.png", fit=ft.ImageFit.CONTAIN)
+            feedback.value = "Não vai chutar nada?" #Talvez: "Ei, vc não vai jogar sério?"
             feedback.color = "#8ac3d1"
             sprite.visible = True
             player_chiaki_bravinha.play()
