@@ -23,11 +23,12 @@ jobs:
       - name: Instalar Flet
         run: pip install flet
 
-      - name: Limpar a Cozinha (Delete old build)
+      - name: Limpar a Cozinha (Garante que não tem lixo)
         run: rm -rf build
 
-      - name: Cozinhar o Site (Build)
-        run: flet build web --base-url /Project-Chika-The-Earl-Grey-Logic/
+      - name: Cozinhar o Site (Build com FORÇA BRUTA)
+        # O "yes |" responde SIM automaticamente se ele perguntar qualquer coisa!
+        run: yes | flet build web --base-url /Project-Chika-The-Earl-Grey-Logic/
 
       - name: Empacotar tudo
         uses: actions/upload-pages-artifact@v3
