@@ -1,0 +1,43 @@
+name: Deploy Web da Chika
+on:
+  push:
+    branches:
+      - Web 
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Instalar Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.12' 
+
+      - name: Instalar Flet
+        run: pip install flet
+
+      - name: Cozinhar o Site (Build)
+        run: flet build web --base-url /Project-Chika-The-Earl-Grey-Logic/
+
+      - name: Empacotar tudo
+        uses: actions/upload-pages-artifact@v2
+        with:
+          path: build/web
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Publicar no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v2
