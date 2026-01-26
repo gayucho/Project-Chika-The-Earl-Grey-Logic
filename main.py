@@ -6,7 +6,7 @@ from data import deck_hiraganas, deck_katakanas, deck_personagens, mapa_sprites
 def main(page: ft.Page):
     page.title = "Project Chika: The Earl Grey Logic"
     page.theme_mode = ft.ThemeMode.DARK
-    page.window.icon = "Sprites/icone.ico"
+    page.window.icon = "sprites/icone.ico"
     page.bgcolor = "#1a1a1a"
 
     page.scroll = "adaptive"
@@ -14,33 +14,33 @@ def main(page: ft.Page):
     page.padding = 20
 
     page.fonts ={
-        "Pixel-Jrpg": "Fontes/DotGothic16-Regular.ttf",
+        "Pixel-Jrpg": "fontes/DotGothic16-Regular.ttf",
     }
 
 
 
-    player_ibuki = ft.Audio(src="Ibuki_sounds/som_correto1.5.mp3", autoplay=False)
+    player_ibuki = ft.Audio(src="ibuki_sounds/som_correto1.5.mp3", autoplay=False)
     page.overlay.append(player_ibuki)
 
-    player_voz_ibuki = ft.Audio(src="Sons/ibuki-mioda.mp3", autoplay=False)
+    player_voz_ibuki = ft.Audio(src="sons/ibuki-mioda.mp3", autoplay=False)
     page.overlay.append(player_voz_ibuki)
 
-    player_monokuma = ft.Audio(src="Sons/daahahahahaha.mp3", autoplay=False)
+    player_monokuma = ft.Audio(src="sons/daahahahahaha.mp3", autoplay=False)
     page.overlay.append(player_monokuma)
 
-    player_monokuma_final = ft.Audio(src="Sons/audiodepair.ogg", autoplay=False)
+    player_monokuma_final = ft.Audio(src="sons/audiodepair.ogg", autoplay=False)
     page.overlay.append(player_monokuma_final)
 
-    player_chiaki_final = ft.Audio(src="Sons/MOSHI-MOSHI.ogg", autoplay=False)
+    player_chiaki_final = ft.Audio(src="sons/MOSHI-MOSHI.ogg", autoplay=False)
     page.overlay.append(player_chiaki_final)
 
-    player_chiaki_bravinha = ft.Audio(src="Sons/chiaki_bravinha.mp3", autoplay=False) #ALERTA DE FOFURA EXTREMA
+    player_chiaki_bravinha = ft.Audio(src="sons/chiaki_bravinha.mp3", autoplay=False) #ALERTA DE FOFURA EXTREMA
     page.overlay.append(player_chiaki_bravinha)
 
-    player_mikan_final = ft.Audio(src="Sons/audiohope.ogg", autoplay=False)
+    player_mikan_final = ft.Audio(src="sons/audiohope.ogg", autoplay=False)
     page.overlay.append(player_mikan_final)
 
-    bgm = ft.Audio(src="BGM/Beautiful Lie (Full).mp3", autoplay=True, volume=0.25, release_mode=ft.audio.ReleaseMode.LOOP,)
+    bgm = ft.Audio(src="bgm/Beautiful Lie (Full).mp3", autoplay=True, volume=0.25, release_mode=ft.audio.ReleaseMode.LOOP,)
     page.overlay.append(bgm)
     
 
@@ -143,7 +143,7 @@ def main(page: ft.Page):
         height=30,
         bgcolor="transparent",
         visible=False,
-        content= ft.Image(src="Sprites/Usami.webp", fit=ft.ImageFit.CONTAIN)
+        content= ft.Image(src="sprites/Usami.webp", fit=ft.ImageFit.CONTAIN)
     )
 
     monokuma = ft.Container(
@@ -151,7 +151,7 @@ def main(page: ft.Page):
         height=150,
         bgcolor="transparent",
         visible=False,
-        content= ft.Image(src="Sprites/Monokuma_angry.png", fit=ft.ImageFit.CONTAIN)
+        content= ft.Image(src="sprites/Monokuma_angry.png", fit=ft.ImageFit.CONTAIN)
     )
 
     sprite = ft.Container(
@@ -197,7 +197,7 @@ def main(page: ft.Page):
             border_radius=5,
             
             content=ft.Image(
-               src="Sprites/mono_icon.png",
+               src="sprites/mono_icon.png",
                 width=50,
                 height=50,
                 fit=ft.ImageFit.CONTAIN,
@@ -270,18 +270,18 @@ def main(page: ft.Page):
 
         
         if jogo['erros'] == 0:
-            hope_despair.content = ft.Image(src="Sprites/Mikan_Tsumiki_3.png", fit=ft.ImageFit.CONTAIN)
+            hope_despair.content = ft.Image(src="sprites/Mikan_Tsumiki_3.png", fit=ft.ImageFit.CONTAIN)
             texto_final.value = "M-me perdoe! E-eu fiquei olhando tanto que achei que i-ia atrapalhar... Mas v-você foi p-perfeito! P-posso cuidar de você agora?"
             texto_final.size = 22
             player_mikan_final.play()
 
         elif jogo['erros'] <= 10:
-            hope_despair.content = ft.Image(src="Sprites/Chiaki_Nanami_3.png", fit=ft.ImageFit.CONTAIN)
+            hope_despair.content = ft.Image(src="sprites/Chiaki_Nanami_3.png", fit=ft.ImageFit.CONTAIN)
             texto_final.value = "Vc foi o melhor, continue assim :3!"
             player_chiaki_final.play()
 
         else:
-            hope_despair.content = ft.Image(src="Sprites/monokuma_despair.png", fit=ft.ImageFit.CONTAIN)
+            hope_despair.content = ft.Image(src="sprites/monokuma_despair.png", fit=ft.ImageFit.CONTAIN)
             texto_final.value = "Parabéns, Ultimate combo breaker!"
             player_monokuma_final.play()
     
@@ -329,7 +329,7 @@ def main(page: ft.Page):
 
 
             else:
-                sprite.content = ft.Image(src="Sprites/Ibuki_Mioda_Halfbody_Sprite_29.png", fit=ft.ImageFit.CONTAIN)
+                sprite.content = ft.Image(src="sprites/Ibuki_Mioda_Halfbody_Sprite_29.png", fit=ft.ImageFit.CONTAIN)
                 player_tocado = player_ibuki.play()
             
             
@@ -391,7 +391,7 @@ def main(page: ft.Page):
         elif resposta_usuario == "":
             feedback.spans = []
 
-            sprite.content = ft.Image(src="Sprites/Chiaki_Nanami 2.png", fit=ft.ImageFit.CONTAIN)
+            sprite.content = ft.Image(src="sprites/Chiaki_Nanami 2.png", fit=ft.ImageFit.CONTAIN)
             feedback.value = "Não vai chutar nada?" #Talvez: "Ei, vc não vai jogar sério?"
             feedback.color = "#8ac3d1"
             sprite.visible = True
@@ -488,4 +488,4 @@ def main(page: ft.Page):
     iniciar_jogo()
 
 
-ft.app(target=main, assets_dir="Assets")
+ft.app(target=main, assets_dir="assets")

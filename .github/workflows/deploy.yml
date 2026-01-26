@@ -20,8 +20,10 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Instalar Flet
-        run: pip install flet
+      - name: Instalar Dependencias
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
 
       - name: Limpar a Cozinha (Garante que não tem lixo)
         run: rm -rf build
